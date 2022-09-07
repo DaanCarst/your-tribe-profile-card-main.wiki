@@ -1,7 +1,7 @@
 # Schetsen
 
-![ih](https://cdn.discordapp.com/attachments/793090681010257933/1017003776764289044/IMG_9922.jpg)
-![hi](https://cdn.discordapp.com/attachments/793090681010257933/1017003777213091840/IMG_9921.jpg)
+![schetsen0](https://cdn.discordapp.com/attachments/793090681010257933/1017003776764289044/IMG_9922.jpg)
+![schetsen1](https://cdn.discordapp.com/attachments/793090681010257933/1017003777213091840/IMG_9921.jpg)
 
 ## Uitleg
 
